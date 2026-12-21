@@ -1,0 +1,28 @@
+# Data Collection and Study Design
+
+Duis nec mattis dui. Nunc luctus neque ut lacus fermentum varius. Donec efficitur porttitor pharetra. Integer at sapien
+nulla. Quisque id tortor in libero aliquam pretium in sed ligula. Proin tincidunt lectus in elit bibendum cursus. Nulla
+facilisi. Nulla finibus erat velit, volutpat lacinia lectus feugiat eu. Donec quis tincidunt turpis. Quisque volutpat,
+nisl eu accumsan dictum, erat eros tristique leo, ac consequat augue neque ut turpis. Pellentesque eu nisi ac mi finibus
+rutrum. Vestibulum ut metus ut est faucibus dictum. Nullam libero massa, maximus in risus vel, mollis condimentum nisl.
+In posuere ligula id pulvinar porta. Nulla vulputate lacus et metus dictum volutpat.
+
+Donec pretium, justo vel sodales dignissim, tortor purus pulvinar libero, vel suscipit tellus erat quis nulla.
+Suspendisse pellentesque urna sed dui porta congue. Donec ac convallis nisl. Integer eleifend, purus a consectetur
+dictum, libero magna luctus nisi, nec placerat lorem turpis ullamcorper ipsum. Morbi volutpat tortor ut tortor sagittis,
+quis aliquet mauris tincidunt. Ut consectetur mi vitae condimentum aliquet. Donec quis viverra elit. Fusce eleifend,
+erat quis porttitor efficitur, diam velit condimentum erat, ac sodales metus mauris a eros. Etiam tristique vestibulum
+pharetra. Curabitur in augue purus. Pellentesque quam ex, rhoncus eget eleifend vel, malesuada in augue. Pellentesque ac
+pellentesque tortor, vitae venenatis ante.
+
+Aenean scelerisque accumsan ultricies. Maecenas elementum metus urna, ac venenatis ante elementum sed. Donec bibendum
+pharetra venenatis. Curabitur non aliquet mauris. Vestibulum ut dictum sem. Praesent ut laoreet velit, non feugiat odio.
+Nam id justo in risus posuere feugiat. Nunc enim massa, pulvinar ultricies viverra sit amet, tincidunt a urna. Nullam
+ullamcorper viverra diam, in interdum mauris ultricies sit amet.
+
+Vestibulum at eleifend ipsum, vitae sollicitudin elit. Suspendisse dictum eleifend faucibus. Sed condimentum odio sapien,
+non mollis lectus iaculis vel. Integer semper odio augue, et ornare erat aliquam vel. Nullam rutrum tellus eros, in
+tincidunt arcu mollis eget. Integer eleifend quam ullamcorper, lobortis enim eget, venenatis neque. In luctus dui a
+pellentesque elementum. Donec vel ante nec purus mollis ornare. Donec a pulvinar lacus. Quisque a velit et nibh
+condimentum commodo. Donec blandit purus ac metus tristique, sit amet ullamcorper orci efficitur. Curabitur non nisl vel
+tellus venenatis cursus. 

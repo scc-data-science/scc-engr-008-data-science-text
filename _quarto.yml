@@ -1,0 +1,62 @@
+project:
+  type: book
+
+book:
+  title: "ENGR 008 – Data Science with Python"
+  author: "Cody Vig"
+  date: "12/19/2026"
+  navbar:
+    background: primary
+    search: true
+    left:
+      - text: "Home"
+        href: index.qmd
+      # - text: "Syllabus"
+      #   href: syllabus.qmd
+      - text: Canvas
+        href: https://solano.instructure.com/courses/1398007
+  page-footer:
+    center: "Solano Community College"
+    right: 
+      - text: '<img src="img/canvas.svg" width="16" height="16" alt="" style="vertical-align: -0.125em;">'
+        href: https://solano.instructure.com/courses/1398007
+      - icon: github
+        href: https://github.com/
+  chapters:
+    - index.qmd
+    - intro.qmd
+    - part: "Part I: Introduction to Data Science"
+      chapters:
+      - part-1/01-intro.qmd
+      - part-1/02-study-design.qmd
+      - part-1/03-tools.qmd
+      - part-1/04-prep.qmd
+    - part: "Part II: Exploring and Understanding Data"
+      # chapters:
+      # - 
+    - part: "Part III: Statistical Inference"
+      # chapters:
+      # - 
+    - part: "Part IV: Modeling and Prediction"
+      # chapters:
+      # - 
+    - part: "Part V: Decision-Making and Communication"
+      # chapters:
+      # - 
+    - references.qmd
+
+bibliography: references.bib
+
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+      # - cosmo
+      # - brand
+    respect-user-color-scheme: true
+  pdf:
+    documentclass: scrreprt
+
+
+
