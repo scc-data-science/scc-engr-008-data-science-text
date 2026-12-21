@@ -1,4 +1,12 @@
-# Introduction to Data Science
+---
+title: "Introduction to Data Science"
+format:
+  html:
+    other-links:
+      - text: Download as Jupyter Notebook
+        href: 01-intro.ipynb
+        icon: journal-code
+---
 
 Duis nec mattis dui. Nunc luctus neque ut lacus fermentum varius. Donec efficitur porttitor pharetra. Integer at sapien
 nulla. Quisque id tortor in libero aliquam pretium in sed ligula. Proin tincidunt lectus in elit bibendum cursus. Nulla
@@ -16,6 +24,11 @@ quis aliquet mauris tincidunt. Ut consectetur mi vitae condimentum aliquet. Done
 erat quis porttitor efficitur, diam velit condimentum erat, ac sodales metus mauris a eros. Etiam tristique vestibulum
 pharetra. Curabitur in augue purus. Pellentesque quam ex, rhoncus eget eleifend vel, malesuada in augue. Pellentesque ac
 pellentesque tortor, vitae venenatis ante.
+
+```{python}
+x = 1
+print(x)
+```
 
 ### Some other stuff
 
